@@ -1,7 +1,7 @@
 # Pippit
 <!-- Profile README for PippitxD -->
 
-<h1 align="center">Hi there, I'm Pippit, or PippitxD! 👋</h1>
+<h1 align="center">Hey! I'm Pippit, or PippitxD! </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?lines=Student.;Arduino+Maker.;C%2B%2B+Enthusiast.;Python+Hacker.;Always+Learning!&center=true&width=500&height=45&color=F7B32B&vCenter=true" alt="Typing SVG" />
